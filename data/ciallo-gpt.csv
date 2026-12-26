@@ -60,7 +60,6 @@ Closure,126
 Closure,128
 Closure,129
 Closure,133
-Closure,146
 Closure,152
 Closure,168
 Codec,2
@@ -69,7 +68,6 @@ Codec,4
 Codec,5
 Codec,6
 Codec,7
-Codec,9
 Codec,10
 Codec,17
 Codec,18
@@ -102,6 +100,7 @@ Csv,6
 Csv,9
 Csv,10
 Csv,11
+Gson,3
 Gson,5
 Gson,8
 Gson,11
@@ -126,7 +125,6 @@ JacksonDatabind,16
 JacksonDatabind,17
 JacksonDatabind,19
 JacksonDatabind,27
-JacksonDatabind,34
 JacksonDatabind,34
 JacksonDatabind,42
 JacksonDatabind,46
@@ -250,4 +248,3 @@ Mockito,38
 Time,4
 Time,15
 Time,19
-Time,23

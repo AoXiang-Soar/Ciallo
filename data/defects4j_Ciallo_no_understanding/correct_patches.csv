@@ -42,7 +42,6 @@ Closure,44,Closure_44_0.diff
 Closure,51,Closure_51_3.diff
 Closure,53,Closure_53_0.diff
 Closure,55,Closure_55_0.diff
-Closure,56,Closure_56_0.diff
 Closure,57,Closure_57_0.diff
 Closure,58,Closure_58_1.diff
 Closure,59,Closure_59_0.diff
@@ -59,6 +58,7 @@ Closure,83,Closure_83_1.diff
 Closure,86,Closure_86_0.diff
 Closure,97,Closure_97_0.diff
 Closure,101,Closure_101_1.diff
+Closure,104,Closure_104_0.diff
 Closure,111,Closure_111_0.diff
 Closure,114,Closure_114_1.diff
 Closure,119,Closure_119_0.diff
@@ -85,11 +85,9 @@ Compress,7,Compress_7_0.diff
 Compress,10,Compress_10_0.diff
 Compress,11,Compress_11_0.diff
 Compress,12,Compress_12_1.diff
-Compress,15,Compress_15_0.diff
-Compress,17,Compress_17_3.diff
+Compress,15,Compress_15_9.diff
 Compress,19,Compress_19_1.diff
 Compress,21,Compress_21_7.diff
-Compress,22,Compress_22_0.diff
 Compress,27,Compress_27_0.diff
 Compress,30,Compress_30_0.diff
 Compress,31,Compress_31_0.diff
@@ -209,6 +207,7 @@ Lang,51,Lang_51_0.diff
 Lang,52,Lang_52_0.diff
 Lang,53,Lang_53_0.diff
 Lang,55,Lang_55_0.diff
+Lang,57,Lang_57_2.diff
 Lang,58,Lang_58_0.diff
 Lang,59,Lang_59_0.diff
 Lang,61,Lang_61_0.diff
@@ -218,7 +217,6 @@ Math,5,Math_5_0.diff
 Math,8,Math_8_2.diff
 Math,11,Math_11_1.diff
 Math,12,Math_12_0.diff
-Math,19,Math_19_1.diff
 Math,26,Math_26_0.diff
 Math,27,Math_27_0.diff
 Math,30,Math_30_2.diff

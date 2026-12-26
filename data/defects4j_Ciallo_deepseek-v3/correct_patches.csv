@@ -1,5 +1,6 @@
 project,bug,file_name
 Chart,1,Chart_1_0.diff
+Chart,3,Chart_3_1.diff
 Chart,4,Chart_4_0.diff
 Chart,6,Chart_6_0.diff
 Chart,7,Chart_7_0.diff
@@ -95,6 +96,7 @@ Compress,1,Compress_1_0.diff
 Compress,5,Compress_5_0.diff
 Compress,7,Compress_7_3.diff
 Compress,10,Compress_10_0.diff
+Compress,15,Compress_15_0.diff
 Compress,19,Compress_19_0.diff
 Compress,21,Compress_21_3.diff
 Compress,27,Compress_27_0.diff
@@ -131,6 +133,7 @@ JacksonCore,25,JacksonCore_25_1.diff
 JacksonDatabind,1,JacksonDatabind_1_0.diff
 JacksonDatabind,4,JacksonDatabind_4_0.diff
 JacksonDatabind,5,JacksonDatabind_5_0.diff
+JacksonDatabind,12,JacksonDatabind_12_0.diff
 JacksonDatabind,17,JacksonDatabind_17_0.diff
 JacksonDatabind,19,JacksonDatabind_19_0.diff
 JacksonDatabind,24,JacksonDatabind_24_0.diff
@@ -194,7 +197,6 @@ Jsoup,89,Jsoup_89_0.diff
 Jsoup,90,Jsoup_90_0.diff
 Jsoup,93,Jsoup_93_0.diff
 JxPath,8,JxPath_8_2.diff
-JxPath,15,JxPath_15_0.diff
 JxPath,21,JxPath_21_0.diff
 Lang,1,Lang_1_0.diff
 Lang,3,Lang_3_0.diff
@@ -221,7 +223,6 @@ Lang,51,Lang_51_0.diff
 Lang,52,Lang_52_0.diff
 Lang,54,Lang_54_0.diff
 Lang,55,Lang_55_0.diff
-Lang,57,Lang_57_1.diff
 Lang,58,Lang_58_0.diff
 Lang,59,Lang_59_0.diff
 Lang,61,Lang_61_0.diff
@@ -251,7 +252,6 @@ Math,61,Math_61_0.diff
 Math,69,Math_69_1.diff
 Math,70,Math_70_0.diff
 Math,72,Math_72_0.diff
-Math,73,Math_73_0.diff
 Math,75,Math_75_2.diff
 Math,79,Math_79_6.diff
 Math,80,Math_80_1.diff
@@ -272,7 +272,6 @@ Mockito,22,Mockito_22_0.diff
 Mockito,24,Mockito_24_0.diff
 Mockito,26,Mockito_26_0.diff
 Mockito,27,Mockito_27_0.diff
-Mockito,28,Mockito_28_0.diff
 Mockito,29,Mockito_29_2.diff
 Mockito,31,Mockito_31_5.diff
 Mockito,32,Mockito_32_0.diff

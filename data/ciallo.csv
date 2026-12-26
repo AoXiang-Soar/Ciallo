@@ -1,4 +1,5 @@
 Chart,1
+Chart,3
 Chart,4
 Chart,6
 Chart,7
@@ -94,6 +95,7 @@ Compress,1
 Compress,5
 Compress,7
 Compress,10
+Compress,15
 Compress,19
 Compress,21
 Compress,27
@@ -130,6 +132,7 @@ JacksonCore,25
 JacksonDatabind,1
 JacksonDatabind,4
 JacksonDatabind,5
+JacksonDatabind,12
 JacksonDatabind,17
 JacksonDatabind,19
 JacksonDatabind,24
@@ -193,7 +196,6 @@ Jsoup,89
 Jsoup,90
 Jsoup,93
 JxPath,8
-JxPath,15
 JxPath,21
 Lang,1
 Lang,3
@@ -220,7 +222,6 @@ Lang,51
 Lang,52
 Lang,54
 Lang,55
-Lang,57
 Lang,58
 Lang,59
 Lang,61
@@ -250,7 +251,6 @@ Math,61
 Math,69
 Math,70
 Math,72
-Math,73
 Math,75
 Math,79
 Math,80
@@ -271,7 +271,6 @@ Mockito,22
 Mockito,24
 Mockito,26
 Mockito,27
-Mockito,28
 Mockito,29
 Mockito,31
 Mockito,32

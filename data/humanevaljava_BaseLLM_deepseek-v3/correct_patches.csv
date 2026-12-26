@@ -94,7 +94,7 @@ MIN_SUBARRAY_SUM,humanevaljava_MIN_SUBARRAY_SUM_0.diff
 MODP,humanevaljava_MODP_0.diff
 MONOTONIC,humanevaljava_MONOTONIC_0.diff
 MULTIPLY,humanevaljava_MULTIPLY_0.diff
-NEXT_SMALLEST，humanevaljava_NEXT_SMALLEST_0.diff
+NEXT_SMALLEST,humanevaljava_NEXT_SMALLEST_0.diff
 NUMERICAL_LETTER_GRADE,humanevaljava_NUMERICAL_LETTER_GRADE_0.diff
 ODD_COUNT,humanevaljava_ODD_COUNT_0.diff
 PAIRS_SUM_TO_ZERO,humanevaljava_PAIRS_SUM_TO_ZERO_0.diff

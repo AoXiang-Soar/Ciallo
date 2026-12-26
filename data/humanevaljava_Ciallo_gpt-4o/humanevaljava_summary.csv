@@ -1,4 +1,4 @@
-framework,project,bug_id,bug_type,ppc,rc,fppt,uts,mts,errtf,errce,tpc,comment
+framework,project,bug_id,bug_type,ppc,rc,fppt,errtf,errce,tpc,comment
 humanevaljava,humanevaljava,ADD,BF,7,5047,2,0,0,7,
 humanevaljava,humanevaljava,ADD_ELEMENTS,BF,11,17105,5,1,1,13,
 humanevaljava,humanevaljava,ADD_EVEN_AT_ODD,BF,16,13340,4,0,0,16,

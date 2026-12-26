@@ -61,7 +61,6 @@ Closure,126,Closure_126_0.diff
 Closure,128,Closure_128_4.diff
 Closure,129,Closure_129_1.diff
 Closure,133,Closure_133_0.diff
-Closure,146,Closure_146_0.diff
 Closure,152,Closure_152_1.diff
 Closure,168,Closure_168_1.diff
 Codec,2,Codec_2_0.diff
@@ -70,7 +69,6 @@ Codec,4,Codec_4_0.diff
 Codec,5,Codec_5_4.diff
 Codec,6,Codec_6_0.diff
 Codec,7,Codec_7_0.diff
-Codec,9,Codec_9_0.diff
 Codec,10,Codec_10_2.diff
 Codec,17,Codec_17_0.diff
 Codec,18,Codec_18_0.diff
@@ -103,6 +101,7 @@ Csv,6,Csv_6_0.diff
 Csv,9,Csv_9_0.diff
 Csv,10,Csv_10_0.diff
 Csv,11,Csv_11_0.diff
+Gson,3,Gson_3_0.diff
 Gson,5,Gson_5_7.diff
 Gson,8,Gson_8_5.diff
 Gson,11,Gson_11_3.diff
@@ -127,7 +126,6 @@ JacksonDatabind,16,JacksonDatabind_16_0.diff
 JacksonDatabind,17,JacksonDatabind_17_0.diff
 JacksonDatabind,19,JacksonDatabind_19_1.diff
 JacksonDatabind,27,JacksonDatabind_27_0.diff
-JacksonDatabind,34,JacksonDatabind_34_0.diff
 JacksonDatabind,34,JacksonDatabind_34_0.diff
 JacksonDatabind,42,JacksonDatabind_42_0.diff
 JacksonDatabind,46,JacksonDatabind_46_0.diff
@@ -251,4 +249,3 @@ Mockito,38,Mockito_38_3.diff
 Time,4,Time_4_0.diff
 Time,15,Time_15_1.diff
 Time,19,Time_19_1.diff
-Time,23,Time_23_0.diff

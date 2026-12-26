@@ -3,7 +3,7 @@ ADD,humanevaljava_ADD_0.diff
 ADD_ELEMENTS,humanevaljava_ADD_ELEMENTS_0.diff
 ADD_EVEN_AT_ODD,humanevaljava_ADD_EVEN_AT_ODD_3.diff
 ALL_PREFIXES,humanevaljava_ALL_PREFIXES_0.diff
-ANTI_SHUFFLE，humanevaljava_ANTI_SHUFFLE_3.diff
+ANTI_SHUFFLE,humanevaljava_ANTI_SHUFFLE_3.diff
 ANY_INT,humanevaljava_ANY_INT_0.diff
 BELOW_THRESHOLD,humanevaljava_BELOW_THRESHOLD_0.diff
 BELOW_ZERO,humanevaljava_BELOW_ZERO_0.diff

@@ -20,9 +20,9 @@ Cli,24,Cli_24_0.diff
 Cli,25,Cli_25_0.diff
 Cli,28,Cli_28_0.diff
 Cli,32,Cli_32_0.diff
+Cli,35,Cli_35_0.diff
 Cli,40,Cli_40_0.diff
 Closure,5,Closure_5_0.diff
-Closure,7,Closure_7_0.diff
 Closure,10,Closure_10_0.diff
 Closure,13,Closure_13_0.diff
 Closure,14,Closure_14_0.diff
@@ -70,8 +70,8 @@ Compress,19,Compress_19_0.diff
 Compress,21,Compress_21_0.diff
 Compress,27,Compress_27_0.diff
 Compress,30,Compress_30_0.diff
+Compress,31,Compress_31_0.diff
 Compress,32,Compress_32_0.diff
-Compress,38,Compress_38_0.diff
 Compress,41,Compress_41_0.diff
 Compress,44,Compress_44_0.diff
 Compress,45,Compress_45_0.diff
@@ -84,6 +84,7 @@ Gson,15,Gson_15_0.diff
 Gson,16,Gson_16_0.diff
 JacksonCore,3,JacksonCore_3_0.diff
 JacksonCore,5,JacksonCore_5_0.diff
+JacksonCore,6,JacksonCore_6_0.diff
 JacksonCore,7,JacksonCore_7_0.diff
 JacksonCore,8,JacksonCore_8_0.diff
 JacksonCore,23,JacksonCore_23_0.diff
@@ -104,6 +105,7 @@ JacksonDatabind,96,JacksonDatabind_96_0.diff
 JacksonDatabind,97,JacksonDatabind_97_0.diff
 JacksonDatabind,99,JacksonDatabind_99_0.diff
 JacksonDatabind,102,JacksonDatabind_102_0.diff
+JacksonXml,3,JacksonXml_3_0.diff
 Jsoup,6,Jsoup_6_0.diff
 Jsoup,10,Jsoup_10_0.diff
 Jsoup,15,Jsoup_15_0.diff
@@ -149,6 +151,7 @@ Lang,40,Lang_40_0.diff
 Lang,43,Lang_43_0.diff
 Lang,44,Lang_44_0.diff
 Lang,45,Lang_45_0.diff
+Lang,49,Lang_49_0.diff
 Lang,51,Lang_51_0.diff
 Lang,52,Lang_52_0.diff
 Lang,54,Lang_54_0.diff
@@ -172,7 +175,6 @@ Math,59,Math_59_0.diff
 Math,69,Math_69_0.diff
 Math,70,Math_70_0.diff
 Math,72,Math_72_0.diff
-Math,79,Math_79_0.diff
 Math,82,Math_82_0.diff
 Math,89,Math_89_0.diff
 Math,91,Math_91_0.diff
@@ -188,7 +190,6 @@ Mockito,24,Mockito_24_0.diff
 Mockito,26,Mockito_26_0.diff
 Mockito,29,Mockito_29_0.diff
 Mockito,34,Mockito_34_0.diff
-Mockito,38,Mockito_38_0.diff
 Time,15,Time_15_0.diff
 Time,20,Time_20_0.diff
 Time,23,Time_23_0.diff
